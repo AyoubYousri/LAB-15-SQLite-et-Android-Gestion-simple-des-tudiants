@@ -12,14 +12,5 @@ Application Android de gestion d'étudiants utilisant une base de données SQLit
 
 ## Captures d'écran
 
-L'Interface de l'app :
-<img width="405" height="857" alt="Capture d'écran" src="https://github.com/user-attachments/assets/ab779819-07f0-4048-b4c0-ef3e2bc27500" />
-
-Ajout d'un étudiant :
-<img width="401" height="857" alt="Capture d'écran" src="https://github.com/user-attachments/assets/5812d88d-28fd-4b13-a09f-768569d05621" />
-
-Recherche de l'etudiant avec l'ID 1 :
-<img width="409" height="857" alt="Capture d'écran" src="https://github.com/user-attachments/assets/d6175fa5-aad0-449b-b97b-a17b07b4fd7c" />
-
-Suppression de l'etudiant avec l'ID 1 :
-<img width="392" height="857" alt="Capture d'écran" src="https://github.com/user-attachments/assets/18b4150b-f571-4922-8958-745caeccb160" />
+<img width="510" height="1073" alt="Capture d&#39;écran 2026-05-10 182233" src="https://github.com/user-attachments/assets/cce4ab59-8265-40c3-a3c0-ab464946fbea" />
+<img width="498" height="1046" alt="Capture d&#39;écran 2026-05-10 183906" src="https://github.com/user-attachments/assets/93bbaa0d-ed3f-4d65-9b5d-94e27a7540d9" />
