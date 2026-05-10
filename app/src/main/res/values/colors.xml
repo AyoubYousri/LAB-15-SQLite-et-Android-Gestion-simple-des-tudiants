@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+
+    <!-- Palette Modernisée -->
+    <color name="bg_gradient_start">#1A237E</color>
+    <color name="bg_gradient_end">#3949AB</color>
+    <color name="panel_background">#FFFFFF</color>
+
+    <color name="btn_add">#4CAF50</color>
+    <color name="btn_add_pressed">#388E3C</color>
+
+    <color name="btn_search">#2196F3</color>
+    <color name="btn_search_pressed">#1976D2</color>
+
+    <color name="btn_delete">#F44336</color>
+    <color name="btn_delete_pressed">#D32F2F</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="input_bg">#F5F5F5</color>
+    <color name="result_bg">#E8EAF6</color>
+</resources>
